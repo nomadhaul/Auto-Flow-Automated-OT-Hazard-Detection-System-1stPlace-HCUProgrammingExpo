@@ -1,6 +1,3 @@
-
-https://github.com/user-attachments/assets/49b7c399-6c1e-4c03-948c-6cb130cc031f
-
 # Auto Flow ICS — Automated OT Hazard Detection & Suppression
 
 **1st Place — HCU Programming Expo**
